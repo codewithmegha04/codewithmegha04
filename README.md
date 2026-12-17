@@ -6,13 +6,15 @@ Clinical Trial Systems Operations professional with nearly 3 years of experience
 ### Professional Background
 - IRT/RTSM study configuration and maintenance
 - Clinical trial workflows and randomization
-- SQL-based database operations and data corrections
+- SQL-based database updates and data corrections
 - Production support and issue investigation
+- Basic XML review and integration support
 
 ### Technical Skills
-- SQL | SQL Server
+- SQL | Microsoft SQL Server
 - Python (Currently Learning)
 - Basic XML Review
+- Foundational Java and web development training
 
 ### Currently Learning
 - Python programming
