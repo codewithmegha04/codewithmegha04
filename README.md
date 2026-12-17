@@ -1,5 +1,25 @@
 # 💫 About Me:
-I have 3 years of experience in Software development(Java and SQL)<br>and right now i have developed interest to learn Python to upgrade skills <br>regarding AI. So currently learning Python.
+# Hi, I'm Megha 👋
+
+Clinical Trial Systems Operations professional with nearly 3 years of experience in IRT/RTSM study configuration, system validation and production support across clinical trial systems.
+
+### Professional Background
+- IRT/RTSM study configuration and maintenance
+- Clinical trial workflows and randomization
+- SQL-based database operations and data corrections
+- Production support and issue investigation
+
+### Technical Skills
+- SQL | SQL Server
+- Python (Currently Learning)
+- Basic XML Review
+
+### Currently Learning
+- Python programming
+- SQL and clinical data analysis
+
+### Connect with Me
+- [LinkedIn](https://www.linkedin.com/in/megha-s-v-630978226/)
 
 
 ## 🌐 Socials:
