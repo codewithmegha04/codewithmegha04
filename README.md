@@ -1,4 +1,3 @@
-# 💫 About Me:
 # Hi, I'm Megha 👋
 
 Clinical Trial Systems Operations professional with nearly 3 years of experience in IRT/RTSM study configuration, system validation and production support across clinical trial systems.
@@ -18,7 +17,7 @@ Clinical Trial Systems Operations professional with nearly 3 years of experience
 
 ### Currently Learning
 - Python programming
-- SQL and clinical data analysis
+- Applying SQL to clinical data analysis
 
 ### Connect with Me
 - [LinkedIn](https://www.linkedin.com/in/megha-s-v-630978226/)
